@@ -1,7 +1,7 @@
 # SWE402 Game Feel Submission
 
 ## Student
-Name and student ID: **[FILL IN: your name and student ID]**
+Name and student ID: **Tariq Fahd Alothman 2022747140**
 
 ## Run
 Unity version: developed and tested in Unity **6000.3.27f1** (the same Unity 6.3 LTS line as the course's 6000.3.2f1).
@@ -33,21 +33,20 @@ No camera shake is used, so there is no shake setting to disable.
 ## Playtest and revision
 Observation, change, and result:
 
-**[FILL IN after a real playtest: have one other person play Before and then After. Do not name them.]**
-
-- Observation(s): [what they said or did]
-- Change I made because of it: [e.g. which parameter on `GameFeelRig` you changed, and from what to what]
-- Result after the change: [what improved]
+- Observation(s): They felt it was soundless
+- Change I made because of it: I added an Event Audio Feedback
+- Result after the change: it sounded better
 
 ## Demonstration video
-Link: **[FILL IN: link to your 2-3 minute narrated video with game audio]**
+Link: https://drive.google.com/file/d/1tdwAXWn3qGa5WY6wSMmyo7KMA7htK3Tf/view?usp=sharing
 
 ## AI use
 Tools, contributions, and how the output was tested and revised:
 
-- **Claude (Anthropic)** was used to plan the approach, write the new C# feedback scripts in `Assets/_Project/Scripts/Feedback/`, synthesize the three sound effects (generated procedurally with Python, so they are original and have no licensing issues), wire the components into `After.unity`, fix the package-manifest errors, and draft this README.
+- Claude was used to plan the approach, write the new C# feedback scripts in `Assets/_Project/Scripts/Feedback/`, synthesize the three sound effects (generated procedurally with Python, so they are original and have no licensing issues), wire the components into `After.unity`, fix the package-manifest errors, and draft this README.
 - No JuiceLab feedback modules or other finished solutions were copied. The starter's gameplay scripts were not modified.
-- I ran the game in Unity, checked the Console for errors, and tested repeated paddle hits, brick hits and a ball loss. **[FILL IN: add anything you personally tested or tuned, and confirm you reviewed the scripts and can explain them.]**
+- I ran the game in Unity, checked the Console for errors, and tested repeated paddle hits, brick hits and a ball loss.
+- I checked 
 
 ## Credits
 Starter adapted from [JuiceLab](https://github.com/serkoceyhan/JuiceLab) by Serkan Ceyhan, MIT. See LICENSE and SOURCE.md.

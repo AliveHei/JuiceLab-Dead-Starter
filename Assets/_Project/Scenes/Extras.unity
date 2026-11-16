@@ -1912,9 +1912,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ae5189465dd4bb8955511862057bbbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EventAudioFeedback
-  paddleClip: {fileID: 0}
-  brickClip: {fileID: 0}
-  lossClip: {fileID: 0}
+  paddleClip: {fileID: 8300000, guid: a678c413f3ba89c46876758d4f5f006b, type: 3}
+  brickClip: {fileID: 8300000, guid: 430991637f1f4264c8a5138581364074, type: 3}
+  lossClip: {fileID: 8300000, guid: 1cb11d9fe8cf1834a8c7cf84c12c3e32, type: 3}
   paddleVolume: 0.55
   brickVolume: 0.45
   lossVolume: 0.8
